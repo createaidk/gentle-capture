@@ -72,14 +72,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Capture" },
-      { name: "description", content: "Capture first. Decide later — or never. A quiet space for fleeting thoughts." },
-      { name: "author", content: "Capture" },
-      { property: "og:title", content: "Capture" },
-      { property: "og:description", content: "Capture first. Decide later — or never. A quiet space for fleeting thoughts." },
+      { title: "Cadence — Calendar & Reminders" },
+      { name: "description", content: "A calm, editorial calendar and reminder app. Plan your days, track what matters." },
+      { name: "author", content: "Cadence" },
+      { property: "og:title", content: "Cadence — Calendar & Reminders" },
+      { property: "og:description", content: "A calm, editorial calendar and reminder app. Plan your days, track what matters." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@capture" },
+      { name: "twitter:site", content: "@cadence" },
     ],
     links: [
       {
